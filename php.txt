@@ -1,0 +1,33 @@
+<?php
+echo "exemplo de array simples <br>";
+$valor = [7,5,6,4,2,8,4];
+$nomes = ["lucas", "ana", "claudia", "banana", "lara", "jorge"];
+
+echo 'o terceiro numero do array $valor é: ';
+print($valor[2]);
+echo '<br>';
+echo 'o quarto nome do array $nomes é: ';
+print($nomes[3]);
+echo "<br><br>";
+
+$i = 0;
+while ($i <= 3){
+	print("$valor[$i] - ");
+	$i++;
+}
+echo "<br><br>";
+$i = 0;
+do{
+	print("$nomes[$i] - ");
+	$i++;
+} while ($i <= 5);
+
+echo "<br><br>";
+for ($i=0; $i <= 5; $i++){
+	print ("$valor[$i] - ");
+	print("$nomes[$i] - ");
+	echo "<br>";
+}
+
+
+?>
